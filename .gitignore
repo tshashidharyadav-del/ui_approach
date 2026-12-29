@@ -1,0 +1,22 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# PyInstaller build artifacts
+build/
+dist/
+
+# Local vault databases & secrets
+*.db
+*.sqlite
+*.sqlite3
+.env
+
+# OS / editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
